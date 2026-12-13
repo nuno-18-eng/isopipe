@@ -1,6 +1,6 @@
 # IsoPipe
 
-> IsoPipe is an app for iPhone, iPad and Mac to draw piping isometrics with your finger and automatically produce the bill of materials, cut list, numbered weld list, signed weld log and an A3 PDF pack (plus DXF and CSV). ASME BPE, ISO and DIN fittings. All projects stay on the device; no account. Free trial, then monthly or annual subscription. Languages: English, French, German, Italian, Portuguese. Made by Nuno Soares (Switzerland).
+> IsoPipe is an app for iPhone, iPad and Mac to draw piping isometrics with your finger and automatically produce the bill of materials, cut list, numbered weld list, signed weld log and an A3 PDF pack (plus DXF and CSV). ASME BPE, ISO and DIN fittings. All projects stay on the device; no account. 3-day free trial, then a subscription: USD 9.99, EUR 9.99 or CHF 10 per month, or USD 99.99, EUR 99.99 or CHF 100 per year (may vary by country). Languages: English, French, German, Italian, Portuguese. Made by Nuno Soares (Switzerland).
 
 - [App Store](https://apps.apple.com/app/id6827701791): download IsoPipe
 - [Home (FR/EN)](https://nuno-18-eng.github.io/isopipe/): features, FAQ, sample PDF pack
